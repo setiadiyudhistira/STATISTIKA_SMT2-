@@ -1,0 +1,1 @@
+# STATISTIKA_SMT2-
